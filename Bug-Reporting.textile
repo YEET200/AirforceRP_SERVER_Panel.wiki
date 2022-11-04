@@ -5,22 +5,13 @@ Rules:
 
 
 ***
-________________________________________________________
-|How Many Bugs Reported | Prizes                       |
-|_______________________|______________________________|
-| > 5 Bugs reported     | Nothing                      |
-|_______________________|______________________________|
+
+How Many Bugs Reported  | Prizes                       
+| > 5 Bugs reported     | Nothing                      | 
 | 5 - 10 Bugs Reported  | Custom Staff Roles           |
-|_______________________|______________________________|
 | 11 - 20 Bugs Reported | Custom Roles Color           |
-|_______________________|______________________________|
 | 21 - 30 Bugs Reported | Colored Rainbow Owner Role   |
-|_______________________|______________________________|
-| 31 - 40 Bugs Reported | update server automaticly    |
-|_______________________|______________________________|
+| 31 - 40 Bugs Reported | update server automatically  |
 | 41 - 50 Bugs Reported | Soft UI                      |
-|_______________________|______________________________|
-| 51 - 60 Bugs Reported | Ability to see admins ingame | 
-|_______________________|______________________________|
+| 51 - 60 Bugs Reported | Ability to see admins in game| 
 | <60 Bugs Reported.    | Remote access into admins pcs|
-|_______________________________________________________
