@@ -5,7 +5,8 @@ Rules:
 
 
 ***
-     
+| HERE IS THE FORMAT| |
+| Reported Bugs         | Prizes                       |
 | > 5 Bugs reported     | Nothing                      | 
 | 5 - 10 Bugs Reported  | Custom Staff Roles           |
 | 11 - 20 Bugs Reported | Custom Roles Color           |
